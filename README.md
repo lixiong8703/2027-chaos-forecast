@@ -16,9 +16,9 @@ is the spoken line. It dodges the crowded angles ($18 eggs, milk on the
 shelf, rent in rice, rent in dollars), and the number is a cause, not a
 label: the oil price is why the tank runs dry.
 
-The line (110 characters, 20 words):
+The line (116 characters, 21 words):
 
-> $130 oil, the school run becomes a walking bus, and a mother counts heads: "Eight kids, one tank, no excuses."
+> 2027: $130 oil, the school run becomes a walking bus, and a mother counts heads: "Eight kids, one tank, no excuses."
 
 ## Run it
 

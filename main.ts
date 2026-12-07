@@ -10,14 +10,16 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // It dodges the crowded angles (eggs at $18, milk on the shelf, rent in
 // rice, rent in dollars) and the number is a cause, not a label: the oil
 // price is why the tank runs dry. No decimal-point numbers, so the line
-// reads as one sentence under any naive split.
+// reads as one sentence under any naive split. R4 (2026-12-07): the line
+// now opens with "2027: " to pin the year in the line itself (R3 M-1 fix);
+// the year prefix is part of the entry, not a label.
 // Runner-up, beaten in the final on the brief's third criterion (its
 // image is vivid but its spoken line is a cabbie's shrug, less quotable
 // and less repeatable than a mother's headcount):
 // "Oil hits $130 and the pump reads like a ransom note, so the cabbie
 // just laughs: \"Same fare, half the tank, welcome to 2027.\""
 const LINE =
-  "$130 oil, the school run becomes a walking bus, and a mother counts heads: \"Eight kids, one tank, no excuses.\"";
+  "2027: $130 oil, the school run becomes a walking bus, and a mother counts heads: \"Eight kids, one tank, no excuses.\"";
 
 // Gate self-check, mirroring the house gate (competition.yaml -> Gate):
 // the file must be UTF-8 text of 1-140 characters, a single line, not only
